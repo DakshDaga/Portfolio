@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090909" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+
+    <!-- Primary Meta Tags -->
+    <title>Daksh Daga — Full Stack Developer & AI Engineer</title>
+    <meta name="title" content="Daksh Daga — Full Stack Developer & AI Engineer" />
+    <meta name="description" content="Full Stack Developer building AI-powered products with React, Node.js, and Gemini AI. Turning complex technical challenges into clean, scalable applications." />
+    <meta name="author" content="Daksh Daga" />
+    <meta name="keywords" content="Daksh Daga, Full Stack Developer, AI Engineer, React, Node.js, Python, Gemini AI, Portfolio" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://dakshdag.dev/" />
+    <meta property="og:title" content="Daksh Daga — Full Stack Developer & AI Engineer" />
+    <meta property="og:description" content="Full Stack Developer building AI-powered products with React, Node.js, and Gemini AI." />
+    <meta property="og:image" content="/og-image.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://dakshdag.dev/" />
+    <meta property="twitter:title" content="Daksh Daga — Full Stack Developer & AI Engineer" />
+    <meta property="twitter:description" content="Full Stack Developer building AI-powered products with React, Node.js, and Gemini AI." />
+    <meta property="twitter:image" content="/og-image.png" />
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        const stored = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.className = theme;
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
