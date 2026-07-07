@@ -375,6 +375,7 @@ const projects = [
   { name: 'Plotly', category: 'Frontend' }],
 
   links: {
+    live: 'https://resume-analyzer-pro-mu.vercel.app/',
     github: 'https://github.com/DakshDaga/TrackMate-Student-Companion'
   },
   problem:
