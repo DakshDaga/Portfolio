@@ -375,6 +375,7 @@ const projects = [
   { name: 'Plotly', category: 'Frontend' }],
 
   links: {
+    live: 'https://trackmate-student-companion.streamlit.app/',
     github: 'https://github.com/DakshDaga/TrackMate-Student-Companion'
   },
   problem:
