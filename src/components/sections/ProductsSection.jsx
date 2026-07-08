@@ -195,7 +195,6 @@ function ProductCard({
                   {cat}
                 </Badge>
               )}
-              <Badge variant="muted" size="sm">{project.year}</Badge>
             </div>
 
             {/* Title */}
